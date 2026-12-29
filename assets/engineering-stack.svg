@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="225" viewBox="0 0 1100 225" role="img" aria-label="Engineering toolkit: AI and ML — Python, PyTorch, Hugging Face, RAG. MLOps — MLflow, DVC, Airflow, GitHub Actions. Infrastructure — AWS, Docker, PostgreSQL, Nginx.">
+<rect x="0.5" y="0.5" width="1099" height="224" rx="12" fill="#101118" stroke="#392530"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(22 18)">
+<rect width="340" height="189" rx="8" fill="#171820" stroke="#3e282e"/>
+<path d="M0 8V181" stroke="#f14554" stroke-width="4"/>
+<path d="M21 23h15l9 14-9 14H21l-9-14z" fill="none" stroke="#ef5261" stroke-width="2"/>
+<text x="55" y="43" font-size="21" font-weight="700" fill="#faf3f4">AI &amp; MACHINE LEARNING</text>
+<text x="23" y="83" font-size="19" fill="#ded6dc">Python · PyTorch</text>
+<text x="23" y="116" font-size="19" fill="#ded6dc">Hugging Face · scikit-learn</text>
+<text x="23" y="149" font-size="19" fill="#ded6dc">LLMs · RAG · Text-to-SQL</text>
+</g>
+<g transform="translate(380 18)">
+<rect width="340" height="189" rx="8" fill="#171820" stroke="#3e282e"/>
+<path d="M0 8V181" stroke="#f14554" stroke-width="4"/>
+<path d="M19 26h20v20H19zM14 31h-4m4 10h-4m34-10h4m-4 10h4" fill="none" stroke="#ef5261" stroke-width="2"/>
+<text x="55" y="43" font-size="21" font-weight="700" fill="#faf3f4">MLOPS &amp; AUTOMATION</text>
+<text x="23" y="83" font-size="19" fill="#ded6dc">MLflow · DVC</text>
+<text x="23" y="116" font-size="19" fill="#ded6dc">Apache Airflow</text>
+<text x="23" y="149" font-size="19" fill="#ded6dc">GitHub Actions · Git</text>
+</g>
+<g transform="translate(738 18)">
+<rect width="340" height="189" rx="8" fill="#171820" stroke="#3e282e"/>
+<path d="M0 8V181" stroke="#f14554" stroke-width="4"/>
+<path d="M19 24h22v8H19zM19 36h22v8H19zM19 48h22v8H19z" fill="none" stroke="#ef5261" stroke-width="2"/>
+<text x="55" y="43" font-size="21" font-weight="700" fill="#faf3f4">CLOUD &amp; BACKEND</text>
+<text x="23" y="83" font-size="19" fill="#ded6dc">AWS · Docker · Nginx</text>
+<text x="23" y="116" font-size="19" fill="#ded6dc">PostgreSQL · SQL</text>
+<text x="23" y="149" font-size="19" fill="#ded6dc">FastAPI · Flask · TypeScript</text>
+</g></g></svg>

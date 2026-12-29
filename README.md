@@ -15,12 +15,6 @@ I build AI-powered applications and the infrastructure that keeps them running �
 - **Working on:** LLM-powered workflows, hybrid RAG, OCR, Text-to-SQL, and production cloud systems.
 - **Exploring:** Agentic AI, self-hosted LLMs, GPU inference and efficient model serving.
 
-## `~/architecture` — Featured engineering workflow
-
-[![Rule-Mitra MLOps architecture — intent data, preprocessing, training, tracking, serving and deployment](assets/architecture-rule-mitra.svg)](https://github.com/ModiVanshN/rule-MItra_mlops)
-
-[**Rule-Mitra MLOps**](https://github.com/ModiVanshN/rule-MItra_mlops) — a public project demonstrating the path from versioned data to reproducible model training, tracking, containerized serving and CI/CD.
-
 ## `~/work` — Professional case studies
 
 <table>
@@ -28,8 +22,6 @@ I build AI-powered applications and the infrastructure that keeps them running �
 <td width="50%" valign="top">
 
 ### [Enterprise Document Management ↗](projects/document-management/README.md)
-![Document platform request flow](assets/architecture-document-management.svg)
-
 Cloud deployment, document workflows and production reliability.
 
 `AWS` `PostgreSQL` `CI/CD`
@@ -40,8 +32,6 @@ Cloud deployment, document workflows and production reliability.
 <td width="50%" valign="top">
 
 ### [Industrial Monitoring & AI ↗](projects/industrial-monitoring-ai/README.md)
-![Industrial telemetry and AI-assisted query flow](assets/architecture-industrial-analytics.svg)
-
 Multi-tenant telemetry, plant analytics and natural-language database querying.
 
 `Text-to-SQL` `Grafana` `PostgreSQL`
@@ -54,8 +44,6 @@ Multi-tenant telemetry, plant analytics and natural-language database querying.
 <td width="50%" valign="top">
 
 ### [Enterprise ERP Architecture ↗](projects/enterprise-erp-design/README.md)
-![ERP modular application architecture](assets/architecture-erp.svg)
-
 Modular system design and scalable infrastructure planning.
 
 `Next.js` `NestJS` `AWS`
@@ -66,8 +54,6 @@ Modular system design and scalable infrastructure planning.
 <td width="50%" valign="top">
 
 ### [Legal Document Intelligence ↗](projects/legal-document-intelligence/README.md)
-![Legal OCR and translation pipeline](assets/architecture-legal-ai.svg)
-
 OCR, multilingual translation and model inference evaluation.
 
 `OCR` `LLMs` `GPU inference`
@@ -78,7 +64,7 @@ OCR, multilingual translation and model inference evaluation.
 </tr>
 </table>
 
-*Company diagrams show anonymized, illustrative architecture concepts rather than internal deployment configurations. Proprietary code, confidential information and exact infrastructure details are excluded.*
+*Company projects are documented as high-level case studies; proprietary source code and confidential information are excluded.*
 
 ## `~/projects` — Public projects
 

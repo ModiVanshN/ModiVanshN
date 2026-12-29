@@ -1,21 +1,29 @@
-# Vansh Modi
+<div align="center">
 
-**Associate AI/ML Engineer · Cybercom Creation**
+# VANSH MODI
 
-Building practical AI systems, reliable ML workflows, and cloud-based applications.
+**Associate AI/ML Engineer @ Cybercom Creation**
+
+`APPLIED AI` · `MLOPS` · `CLOUD ENGINEERING`
+
+Building practical AI systems, reproducible ML workflows and reliable cloud applications.
 
 [LinkedIn](https://www.linkedin.com/in/vansh-modi-b67153254/) · Ahmedabad, India
 
+</div>
+
 ---
 
-## What I work on
+## Engineering focus
 
-- **Applied AI:** LLM integration, retrieval-augmented generation (RAG), document intelligence, and Text-to-SQL.
-- **MLOps:** Experiment tracking, data and model versioning, reproducible pipelines, and deployment automation.
-- **Cloud engineering:** AWS infrastructure, containerized applications, CI/CD, and production reliability.
-- **Current interests:** Agentic AI, self-hosted models, model serving, and inference optimization.
+| Domain | Focus |
+| :--- | :--- |
+| **Applied AI** | LLMs, hybrid RAG, document intelligence, Text-to-SQL |
+| **MLOps** | Reproducible pipelines, experiment tracking, model versioning |
+| **Cloud** | AWS, deployment automation, infrastructure and reliability |
+| **Exploration** | Agentic AI, self-hosted LLMs, model serving and inference optimization |
 
-## Professional experience — case studies
+## Professional case studies
 
 The following README-only case studies describe high-level engineering contributions. Proprietary company source code and confidential information are intentionally excluded.
 
@@ -26,7 +34,7 @@ The following README-only case studies describe high-level engineering contribut
 | [Enterprise ERP Architecture](projects/enterprise-erp-design/README.md) | Modular system design and infrastructure planning | Architecture planning |
 | [Legal Document Intelligence & Translation](projects/legal-document-intelligence/README.md) | OCR, multilingual translation, and inference evaluation | Research / evaluation |
 
-## Selected projects (public code)
+## Open-source & personal projects
 
 | Project | Focus | Technologies |
 | :--- | :--- | :--- |
@@ -44,7 +52,7 @@ The following README-only case studies describe high-level engineering contribut
 | MLOps & automation | MLflow, DVC, Apache Airflow, GitHub Actions |
 | Infrastructure | AWS, Docker, PostgreSQL, Nginx, Git |
 
-## Background
+## Education
 
 B.E. Computer Engineering — Vishwakarma Government Engineering College, 2026.
 

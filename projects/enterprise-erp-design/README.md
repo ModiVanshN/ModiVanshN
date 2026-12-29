@@ -7,6 +7,14 @@
 
 Contributed to planning a modular enterprise resource planning application intended to support core business workflows across purchasing, inventory, sales, finance, and reporting. The focus was on translating broad requirements into a coherent application architecture and deployment plan.
 
+## Architecture overview
+
+![Proposed modular architecture: a web client, role-aware API, business modules, shared persistence and background jobs.](../../assets/architecture-erp.svg)
+
+This design separates user-facing workflows from background tasks while keeping business logic organized into modules.
+
+*Illustrative, anonymized architecture for portfolio discussion; this is not an internal infrastructure diagram or a disclosure of the deployed system configuration.*
+
 ## Contributions
 
 - Helped analyze functional requirements and identify shared system capabilities.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-label="Vansh Modi, Associate AI/ML Engineer. Build. Automate. Deploy.">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b11"/><stop offset="1" stop-color="#200a11"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="0"><stop stop-color="#f13646"/><stop offset="1" stop-color="#761723"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#d91631" stop-opacity=".28"/><stop offset="1" stop-color="#100b11" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b1414c" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs>
+<rect width="1100" height="320" fill="url(#bg)" rx="14"/>
+<rect x="1" y="1" width="1098" height="318" rx="13" fill="none" stroke="#49242c"/>
+<rect x="1" y="1" width="1098" height="318" fill="url(#grid)" rx="13"/>
+<ellipse cx="900" cy="160" rx="300" ry="240" fill="url(#glow)"/>
+<g fill="none" stroke="#ef394e">
+<path d="M816 30 1049 30 1082 63V253L1048 290H816L781 253V64Z" stroke-opacity=".22"/>
+<path d="M845 55H1020L1052 88V232L1020 265H845L812 232V88Z" stroke-opacity=".48"/>
+<path d="M874 81H990L1022 114V206L990 239H874L842 206V114Z" stroke-opacity=".6" stroke-width="2"/>
+<path d="M933 80V239M842 160H1022M866 105 998 215M998 105 866 215" stroke-opacity=".17"/>
+<path d="M813 100H756L716 140H682M1052 220H1073M844 265 812 296H745" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="932" cy="160" r="61" stroke-opacity=".32" stroke-dasharray="5 7"/>
+<path d="M906 128 878 160 906 192M958 128 986 160 958 192M946 118 918 202" stroke="#ff5f6a" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+<circle cx="681" cy="140" r="4" fill="#f13646"/><circle cx="756" cy="100" r="4" fill="#f13646"/>
+</g>
+<path d="M36 34H108" stroke="url(#edge)" stroke-width="4"/>
+<circle cx="124" cy="34" r="3" fill="#f13646"/>
+<text x="42" y="80" font-family="monospace" font-size="17" letter-spacing="3" fill="#f66772">ENGINEERING / AHMEDABAD, INDIA</text>
+<text x="38" y="155" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="66" letter-spacing="1" fill="#f5f3f3">VANSH <tspan fill="#f13e4d">MODI</tspan></text>
+<text x="43" y="194" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#e4dbe0">Associate AI/ML Engineer</text>
+<text x="43" y="226" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#b5a6ae">Applied AI · MLOps · Cloud Engineering</text>
+<path d="M43 255H657" stroke="#68313c" stroke-width="1"/>
+<text x="43" y="282" font-family="monospace" font-size="16" letter-spacing="2" fill="#fa626e">BUILD. AUTOMATE. DEPLOY.</text>
+<path d="M1054 302h25v-25" fill="none" stroke="#f13646" stroke-width="2"/>
+</svg>

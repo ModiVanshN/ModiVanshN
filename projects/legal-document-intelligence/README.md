@@ -7,14 +7,6 @@
 
 A document-intelligence research initiative exploring private, reliable English–Gujarati translation and OCR for scanned legal documents. The work focuses on evaluating practical processing pipelines and deployment approaches rather than treating model output as authoritative legal advice.
 
-## Architecture overview
-
-![Research workflow: document intake, two-pass OCR, translation, human review and reviewed output.](../../assets/architecture-legal-ai.svg)
-
-The two OCR passes are intended to improve extraction quality before translation; human review remains necessary for domain-specific documents.
-
-*Illustrative, anonymized architecture for portfolio discussion; this is not an internal infrastructure diagram or a disclosure of the deployed system configuration.*
-
 ## Contributions
 
 - Researched OCR and document-processing options for scanned and multilingual material.

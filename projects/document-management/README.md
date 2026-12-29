@@ -7,14 +7,6 @@
 
 An enterprise document management application intended to centralize document storage, access, and retrieval. The engineering work focused on making a full-stack application deployable, maintainable, and reliable in a cloud environment.
 
-## Architecture overview
-
-![High-level request flow: a web interface talks to an application API, which handles metadata and document storage separately.](../../assets/architecture-document-management.svg)
-
-This separation keeps structured records and document payloads in storage systems suited to their respective access patterns.
-
-*Illustrative, anonymized architecture for portfolio discussion; this is not an internal infrastructure diagram or a disclosure of the deployed system configuration.*
-
 ## Contributions
 
 - Contributed to AWS infrastructure planning and application deployment.

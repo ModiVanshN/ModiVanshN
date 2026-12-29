@@ -1,59 +1,124 @@
 <div align="center">
 
-# VANSH MODI
+<img src="assets/profile-hero.svg" alt="Vansh Modi — Associate AI/ML Engineer | Applied AI, MLOps and Cloud Engineering" width="100%">
 
-**Associate AI/ML Engineer @ Cybercom Creation**
+**Associate AI/ML Engineer · Cybercom Creation**
 
-`APPLIED AI` · `MLOPS` · `CLOUD ENGINEERING`
-
-Building practical AI systems, reproducible ML workflows and reliable cloud applications.
-
-[LinkedIn](https://www.linkedin.com/in/vansh-modi-b67153254/) · Ahmedabad, India
+[LinkedIn](https://www.linkedin.com/in/vansh-modi-b67153254/) &nbsp;·&nbsp; [Repositories](https://github.com/ModiVanshN?tab=repositories) &nbsp;·&nbsp; Ahmedabad, India
 
 </div>
 
+## `~/about`
+
+I build AI-powered applications and the infrastructure that keeps them running — from document intelligence and retrieval pipelines to deployment automation.
+
+- **Working on:** LLM-powered workflows, hybrid RAG, OCR, Text-to-SQL, and production cloud systems.
+- **Exploring:** Agentic AI, self-hosted LLMs, GPU inference and efficient model serving.
+
+## `~/work` — Professional case studies
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Enterprise Document Management ↗](projects/document-management/README.md)
+Cloud deployment, document workflows and production reliability.
+
+`AWS` `PostgreSQL` `CI/CD`
+
+**Production support**
+
+</td>
+<td width="50%" valign="top">
+
+### [Industrial Monitoring & AI ↗](projects/industrial-monitoring-ai/README.md)
+Multi-tenant telemetry, plant analytics and natural-language database querying.
+
+`Text-to-SQL` `Grafana` `PostgreSQL`
+
+**Prototype / architecture**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Enterprise ERP Architecture ↗](projects/enterprise-erp-design/README.md)
+Modular system design and scalable infrastructure planning.
+
+`Next.js` `NestJS` `AWS`
+
+**Architecture planning**
+
+</td>
+<td width="50%" valign="top">
+
+### [Legal Document Intelligence ↗](projects/legal-document-intelligence/README.md)
+OCR, multilingual translation and model inference evaluation.
+
+`OCR` `LLMs` `GPU inference`
+
+**Research / evaluation**
+
+</td>
+</tr>
+</table>
+
+*Company projects are documented as high-level case studies; proprietary source code and confidential information are excluded.*
+
+## `~/projects` — Public projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Rule-Mitra MLOps ↗](https://github.com/ModiVanshN/rule-MItra_mlops)
+Policy chatbot with versioned training, experiment tracking and deployment workflows.
+
+`PyTorch` `MLflow` `DVC` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### [Upsummify ↗](https://github.com/ModiVanshN/UPSUMMIFY)
+Multilingual text and PDF summarization.
+
+`Transformers` `Streamlit` `PyMuPDF`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Fitness Tracker ↗](https://github.com/ModiVanshN/Fitness--Tracker)
+Computer-vision workout repetition tracking.
+
+`OpenCV` `MediaPipe` `React`
+
+</td>
+<td width="50%" valign="top">
+
+### [Yoga Pose Detector ↗](https://github.com/ModiVanshN/YogaPoseDetector)
+Real-time pose detection and duration tracking.
+
+`Python` `OpenCV` `Flask`
+
+</td>
+</tr>
+</table>
+
+## `~/stack`
+
+<img src="assets/engineering-stack.svg" width="100%" alt="AI and ML: Python, PyTorch, Hugging Face, scikit-learn, LLMs, RAG, Text-to-SQL. MLOps: MLflow, DVC, Apache Airflow, GitHub Actions, Git. Cloud and backend: AWS, Docker, Nginx, PostgreSQL, SQL, FastAPI, Flask, TypeScript.">
+
+## `~/background`
+
+B.E. Computer Engineering · Vishwakarma Government Engineering College · 2026
+
 ---
 
-## Engineering focus
+<div align="center">
 
-| Domain | Focus |
-| :--- | :--- |
-| **Applied AI** | LLMs, hybrid RAG, document intelligence, Text-to-SQL |
-| **MLOps** | Reproducible pipelines, experiment tracking, model versioning |
-| **Cloud** | AWS, deployment automation, infrastructure and reliability |
-| **Exploration** | Agentic AI, self-hosted LLMs, model serving and inference optimization |
+`Build systems that work beyond the notebook.`
 
-## Professional case studies
-
-The following README-only case studies describe high-level engineering contributions. Proprietary company source code and confidential information are intentionally excluded.
-
-| Case study | Scope | Status |
-| :--- | :--- | :--- |
-| [Enterprise Document Management](projects/document-management/README.md) | Cloud deployment, document workflows, and operational reliability | Production support |
-| [Industrial Monitoring & AI Analytics](projects/industrial-monitoring-ai/README.md) | Telemetry, multi-tenant analytics, and Text-to-SQL | Prototype / architecture |
-| [Enterprise ERP Architecture](projects/enterprise-erp-design/README.md) | Modular system design and infrastructure planning | Architecture planning |
-| [Legal Document Intelligence & Translation](projects/legal-document-intelligence/README.md) | OCR, multilingual translation, and inference evaluation | Research / evaluation |
-
-## Open-source & personal projects
-
-| Project | Focus | Technologies |
-| :--- | :--- | :--- |
-| [Rule-Mitra MLOps](https://github.com/ModiVanshN/rule-MItra_mlops) | Policy chatbot with training, tracking, versioning, and deployment pipelines | PyTorch, MLflow, DVC, FastAPI, Docker |
-| [Upsummify](https://github.com/ModiVanshN/UPSUMMIFY) | Multilingual text and PDF summarization with downloadable results | Python, Transformers, Streamlit, PyMuPDF |
-| [Fitness Tracker](https://github.com/ModiVanshN/Fitness--Tracker) | Computer-vision workout repetition tracking | OpenCV, MediaPipe, Flask, React |
-| [Yoga Pose Detector](https://github.com/ModiVanshN/YogaPoseDetector) | Real-time pose detection and duration tracking | OpenCV, MediaPipe, Python, Flask |
-
-## Technical toolkit
-
-| Area | Technologies |
-| :--- | :--- |
-| Languages & APIs | Python, SQL, TypeScript, FastAPI, Flask |
-| AI & machine learning | PyTorch, scikit-learn, Hugging Face Transformers, LLMs, RAG |
-| MLOps & automation | MLflow, DVC, Apache Airflow, GitHub Actions |
-| Infrastructure | AWS, Docker, PostgreSQL, Nginx, Git |
-
-## Education
-
-B.E. Computer Engineering — Vishwakarma Government Engineering College, 2026.
-
-I care about building systems that are not only functional, but also reproducible, maintainable, and suitable for real-world deployment.
+</div>
